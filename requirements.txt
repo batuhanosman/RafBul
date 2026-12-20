@@ -1,0 +1,7 @@
+langchain
+langgraph
+langchain-ollama
+ollama
+sentence-transformers
+faiss-cpu
+python-dotenv
